@@ -1,1 +1,2 @@
 Learning Git
+Today I learned Git Commit.
